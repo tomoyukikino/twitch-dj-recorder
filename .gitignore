@@ -1,0 +1,8 @@
+.DS_Store
+/twitch-dj-recorder
+/dist/
+/events.json
+/config.json
+*.ts
+*.mp4
+*.log

@@ -1,0 +1,43 @@
+{
+  "artists": [
+    {
+      "name": "aiobahn",
+      "aliases": ["Aiobahn"]
+    },
+    {
+      "name": "原口沙輔",
+      "aliases": ["Sasuke Haraguchi", "sasuke haraguchi"]
+    }
+  ],
+  "known_channels": [
+    "mogra",
+    "synthesizerchan",
+    "synthesizerchan2"
+  ],
+  "discovery": {
+    "enabled": true,
+    "model": "gpt-5.5",
+    "interval_minutes": 360,
+    "lookahead_hours": 168,
+    "min_confidence": 0.8,
+    "allowed_channels_only": true,
+    "search_context_size": "low",
+    "openai_api_key_env": "OPENAI_API_KEY",
+    "openai_base_url": "https://api.openai.com/v1"
+  },
+  "recording": {
+    "dir": "~/Movies/twitch",
+    "quality": "best",
+    "streamlink_path": "streamlink",
+    "check_interval_seconds": 60,
+    "start_window_minutes": 15,
+    "retry_stream_seconds": 60,
+    "retry_minutes": 180,
+    "keep_after_end_minutes": 60,
+    "allow_unknown_channels": false,
+    "dry_run": false
+  },
+  "state": {
+    "events_path": "events.json"
+  }
+}
